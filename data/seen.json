@@ -604,12 +604,6 @@
     "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html"
   ],
   "http://feeds.bbci.co.uk/news/world/rss.xml": [
-    "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o#1",
-    "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o#1",
-    "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o#1",
-    "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo#2",
-    "https://www.bbc.co.uk/news/videos/c9772gv4elk3o#2",
-    "https://www.bbc.co.uk/news/articles/crjeqjz25z27o#3",
     "https://www.bbc.co.uk/news/articles/c6p9d30727jro#0",
     "https://www.bbc.co.uk/news/articles/cm930evq1nv1o#0",
     "https://www.bbc.co.uk/news/articles/cmwy0zje01glo#0",
@@ -903,7 +897,13 @@
     "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo#1",
     "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no#2",
     "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo#3",
-    "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#3"
+    "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#3",
+    "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#0",
+    "https://www.bbc.co.uk/news/videos/cq988yn96773o#0",
+    "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#0",
+    "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#1",
+    "https://www.bbc.co.uk/news/articles/cmn003y2p407o#1",
+    "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#1"
   ],
   "https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en": [
     "CBMioAFBVV95cUxPSXJzVk41YlE3LWc5ZVlXVVFiejJOSXhyOTM4WjlvMnNJN0M5UGtqWGVLanA3dVVlbW5UaTRjdWd3UE1lX21GQVZvYkoyYnFNUF9nX2ZqRUxweEZ2R3ZkX2pVYXFzUkZEOWpxbGZHa1ZmZHpwclBYdDVXRDVGWUlRZGdjRlRzTm5QbEZGSzVOMC1PWXk4eTBtUW1keXUwWjdh",
@@ -1208,7 +1208,6 @@
     "CBMipwFBVV95cUxQWUU1TXNGZ0ZndE1kYUE2ZGVIMDYwdzlKOEFLaWE1eHp4eEd5dTVPZFVuaUNCZFdoXzdXV0R5VnBCamN6V09jTk9IR2hqU2s3OTBOeWVoRHpyQ09VS016SWNncmJtaUZMQXJRams3NkRvcDJrTEpidVVXVWlTVlE0S0dVTjR0dHpkVVlfNmxhNXpnQ29jbUczTk1mcTBaaE5GNE83S1l3cw"
   ],
   "https://www.scmp.com/rss/4/feed": [
-    "https://www.scmp.com/news/china/diplomacy/article/3377160/china-rejects-tokyo-governors-anti-japan-education-claim-after-fatal-train-push",
     "https://www.scmp.com/news/china/military/article/3377113/kmt-lawmaker-sparks-row-plans-cut-taiwans-defence-funding",
     "https://www.scmp.com/news/china/politics/article/3377155/vice-premier-zhang-guoqing-replace-ousted-shanghai-party-chief",
     "https://www.scmp.com/news/china/military/article/3377126/china-unveils-next-generation-advances-helicopter-tech-zhuhai-air-show",
@@ -1507,7 +1506,8 @@
     "https://www.scmp.com/news/china/diplomacy/article/3378979/china-and-central-asian-nations-vow-boost-mineral-supply-chain-links",
     "https://www.scmp.com/news/china/diplomacy/article/3379011/china-accuses-us-intimidation-tactics-latin-american-caribbean-visa-row",
     "https://www.scmp.com/news/china/science/article/3379014/how-2-jet-streams-met-heated-us-and-may-have-warmed-china",
-    "https://www.scmp.com/news/china/military/article/3378978/taiwan-overhauls-coastal-defence-counter-pla-grey-zone-strategy"
+    "https://www.scmp.com/news/china/military/article/3378978/taiwan-overhauls-coastal-defence-counter-pla-grey-zone-strategy",
+    "https://www.scmp.com/news/china/diplomacy/article/3379045/chinas-top-diplomat-encourages-eu-treat-beijing-partner-not-rival"
   ],
   "https://news.google.com/rss/search?q=site:euronews.com&hl=en-US&gl=US&ceid=US:en": [
     "CBMivgFBVV95cUxPNTQ5NkIxRHNUOE5NeGRTQnEzOVRpUExROXZyd0pNb3ZOTUpDVm51NlgyVG9jX0xqS2xyc3dvaHc2Y0JzcDFxam5mWjdNVXZrWmlHQUhTdTFSZUwtdldCMWU0cTZTSVdLQkwyRTZjcU9MQll5T01kYzV5cXNmQUdmOE8yXzdkeFZNQ21fSXROanpKZTQ0OXpJMHJzdDdRenlGM09hMERiN3N3M0pLN2sxdmlhTzBldFJIa1pDX3Zn",
@@ -1812,11 +1812,6 @@
     "CBMiqgFBVV95cUxNU094cWxWX1ZpellCWTE1LVpkbjlYX0Fseko4MjVqUDhRY1hySGFXMy14eTN0Nk5aSVk1anBCVVRjUEtiRVZZZE8yUnpkN3dVbG9LUDljTndLRm9YLXdmTmhUbEcwT2VEd040UTVsbVFSLVpsellBcExtR2F1M2lMSDFLWldSeF8xX1pWc2tXQUpVMFNpUV9mNVhFelB5RHFfOVlPemdoTjA1QQ"
   ],
   "https://en.yna.co.kr/RSS/news.xml": [
-    "https://en.yna.co.kr/view/AEN20261217002100315",
-    "https://en.yna.co.kr/view/AEN20261217001700320",
-    "https://en.yna.co.kr/view/AEN20261217001600320",
-    "https://en.yna.co.kr/view/AEN20261217000351315",
-    "https://en.yna.co.kr/view/AEN20261217001500315",
     "https://en.yna.co.kr/view/AEN20261217001300315",
     "https://en.yna.co.kr/view/AEN20261216002551320",
     "https://en.yna.co.kr/view/AEN20261217009900315",
@@ -2111,31 +2106,14 @@
     "https://en.yna.co.kr/view/AEN20261222009600315",
     "https://en.yna.co.kr/view/AEN20261222001955315",
     "https://en.yna.co.kr/view/AEN20261222009500315",
-    "https://en.yna.co.kr/view/AEN20261222001954315"
+    "https://en.yna.co.kr/view/AEN20261222001954315",
+    "https://en.yna.co.kr/view/AEN20261223000700315",
+    "https://en.yna.co.kr/view/AEN20261223000600315",
+    "https://en.yna.co.kr/view/AEN20261223000500315",
+    "https://en.yna.co.kr/view/AEN20261223000400315",
+    "https://en.yna.co.kr/view/AEN20261223000300315"
   ],
   "https://www.aljazeera.com/xml/rss/all.xml": [
-    "https://www.aljazeera.com/?t=1797602733",
-    "https://www.aljazeera.com/?t=1796396021",
-    "https://www.aljazeera.com/?t=1797628742",
-    "https://www.aljazeera.com/?t=1797629997",
-    "https://www.aljazeera.com/?t=1797607394",
-    "https://www.aljazeera.com/?t=1797629359",
-    "https://www.aljazeera.com/?t=1797623466",
-    "https://www.aljazeera.com/?t=1797624580",
-    "https://www.aljazeera.com/?t=1797607639",
-    "https://www.aljazeera.com/?t=1797615628",
-    "https://www.aljazeera.com/?t=1797621128",
-    "https://www.aljazeera.com/?t=1797623345",
-    "https://www.aljazeera.com/?t=1797618204",
-    "https://www.aljazeera.com/?t=1797615743",
-    "https://www.aljazeera.com/?t=1797643784",
-    "https://www.aljazeera.com/?t=1797634858",
-    "https://www.aljazeera.com/?t=1797641422",
-    "https://www.aljazeera.com/?t=1797635397",
-    "https://www.aljazeera.com/?t=1797639463",
-    "https://www.aljazeera.com/?t=1797629754",
-    "https://www.aljazeera.com/?t=1797513841",
-    "https://www.aljazeera.com/?t=1797602058",
     "https://www.aljazeera.com/?t=1797631210",
     "https://www.aljazeera.com/?t=1797633830",
     "https://www.aljazeera.com/?t=1797623375",
@@ -2413,7 +2391,29 @@
     "https://www.aljazeera.com/?t=1797940275",
     "https://www.aljazeera.com/?t=1797930765",
     "https://www.aljazeera.com/?t=1797934839",
-    "https://www.aljazeera.com/?t=1797932826"
+    "https://www.aljazeera.com/?t=1797932826",
+    "https://www.aljazeera.com/?t=1797974360",
+    "https://www.aljazeera.com/?t=1797974711",
+    "https://www.aljazeera.com/?t=1797974536",
+    "https://www.aljazeera.com/?t=1797974385",
+    "https://www.aljazeera.com/?t=1797968297",
+    "https://www.aljazeera.com/?t=1797966661",
+    "https://www.aljazeera.com/?t=1797968676",
+    "https://www.aljazeera.com/?t=1797972051",
+    "https://www.aljazeera.com/?t=1797971137",
+    "https://www.aljazeera.com/?t=1797964152",
+    "https://www.aljazeera.com/?t=1797962933",
+    "https://www.aljazeera.com/?t=1797965763",
+    "https://www.aljazeera.com/?t=1797968273",
+    "https://www.aljazeera.com/?t=1797967604",
+    "https://www.aljazeera.com/?t=1797962762",
+    "https://www.aljazeera.com/?t=1797957732",
+    "https://www.aljazeera.com/?t=1797956705",
+    "https://www.aljazeera.com/?t=1797932320",
+    "https://www.aljazeera.com/?t=1797946747",
+    "https://www.aljazeera.com/?t=1797951587",
+    "https://www.aljazeera.com/?t=1797930656",
+    "https://www.aljazeera.com/?t=1797958290"
   ],
   "https://allafrica.com/tools/headlines/rdf/africa/headlines.rdf": [
     "https://allafrica.com/stories/202611300329.html",
@@ -2851,12 +2851,6 @@
     "https://en.mercopress.com/2026/12/22/us-and-colombia-give-conflicting-accounts-of-boat-strike-survivors?utm_source=feed&utm_medium=rss&utm_content=latin-america&utm_campaign=rss"
   ],
   "https://www.abc.net.au/news/feed/2942460/rss.xml": [
-    "https://www.abc.net.au/news/2026-11-22/dawn-fraser-to-attend-1956-melbourne-olympics-70th-anniversary/107413872",
-    "https://www.abc.net.au/news/2026-11-22/cricket-australia-not-picking-sides-cummins-sandpaper-feud/107414652",
-    "https://www.abc.net.au/news/2026-11-22/afl-origin-teams-horne-francis-nasiah-recruitment-plan/107414456",
-    "https://www.abc.net.au/news/2026-11-22/cricket-india-highest-test-score-against-new-zealand/107414256",
-    "https://www.abc.net.au/news/2026-11-22/wallabies-australia-wales-rugby-nations-championship-test/107414310",
-    "https://www.abc.net.au/news/2026-11-22/nrl-craig-bellamy-melbourne-storm-coaching-end-2027-season/107414288",
     "https://www.abc.net.au/news/2026-11-22/f1-live-las-vegas-grand-prix-oscar-piastri/106998746",
     "https://www.abc.net.au/news/2026-11-23/australia-draws-with-denmark-at-fifa-u17-world-cup/107415340",
     "https://www.abc.net.au/news/2026-11-23/oscar-piastri-third-f1-las-vegas-grand-prix/106998752",
@@ -3150,6 +3144,12 @@
     "https://www.abc.net.au/news/2026-12-22/rising-aussie-teen-tennis-star-emerson-jones/107515508",
     "https://www.abc.net.au/news/2026-12-22/todd-murphy-sam-konstas-boxing-day-test-squad/107527020",
     "https://www.abc.net.au/news/2026-12-22/mp-kristie-johnston-new-attempt-kill-hobart-stadium-project/107528530",
-    "https://www.abc.net.au/news/2026-12-22/australia-pat-cummins-boxing-day-test-new-zealand-melbourne/107528464"
+    "https://www.abc.net.au/news/2026-12-22/australia-pat-cummins-boxing-day-test-new-zealand-melbourne/107528464",
+    "https://www.abc.net.au/news/2026-12-23/kevin-durant-heartbroken-after-nike-split-lebron-james/107530716",
+    "https://www.abc.net.au/news/2026-12-23/luis-rubiales-conviction-upheld-world-cup-kiss-on-jenni-hermoso/107530660",
+    "https://www.abc.net.au/news/2026-12-23/akira-santillan-handed-seven-year-doping-ban-from-tennis/107530498",
+    "https://www.abc.net.au/news/2026-12-23/sam-kerr-signs-new-deal-with-chelsea/107530436",
+    "https://www.abc.net.au/news/2026-12-23/jake-fraser-mcgurk-hits-fastest-bbl-century/107530418",
+    "https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102"
   ]
 }
