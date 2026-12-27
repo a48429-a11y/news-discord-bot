@@ -1,8 +1,5 @@
 {
   "https://news.google.com/rss/search?q=site:reuters.com&hl=ja&gl=JP&ceid=JP:ja": [
-    "CBMikAFBVV95cUxORnJRd1FzcHE3a1lvZTEyNzE3S2k1LVh2UVFibzdjZEZoMnAtdFZSYlh3V25icjhGeWt2N05KWndGeGplOWRwaGEyaGVLUGZtTTJ4OF8xazF1SGNyM3JXcUtob1B6a3hMeG42bTNWRmh2NXpCdFJVUnJpOFF0aWVXeGZ5VGN6SWJXUUxPOUxjcFQ",
-    "CBMihgFBVV95cUxPeXRrbHhobmZpTDI5eC1UeUN3LXpsWE5PVWx3QmdUSlVPNm5TZUxIaU9BSDV6ajRIN1BVRDRYdUdjLW11bjhCQXc3MllKdVhxZU81MC1OOUdZTWJhajJOUnZtalY2elY1TTRZSFQ2Znc5QzdacmRPWk1BUkx4V3lrQ0x5S2dxZw",
-    "CBMifkFVX3lxTFBKWF85SVpFRXJlcjVIUmI4ZG5vWmp1XzFoQkh4U3B3UDZPQnV5LTdSdFUyLXhueHpTcHQzQUVDdjdhT01mSkFwaWotMllLSHVSdWhXT1lXb3RfVkotWWNRUU9teGZyc01xekgxdXNQVGNKeThrUWlvSzVDM3pUUQ",
     "CBMihAFBVV95cUxPbEVGVDYweXdyeVp4S3ZYR2ptLWVNTFhiaFhaQk9laEV1NzlmQ1BvWUthdFVzaGJtMlR3RVF2TGpvYWtMZGxYbXVWSlZyOWRjQWlQTTJlaHJLVkdnUEpJMzVWYXZyYnlfbkxJel9lcUFmaFFoN0U1a0tKSHY4SF92dDNZZms",
     "CBMihwFBVV95cUxPYldyby04VXFOQm42R0UzeUZJemNhZHRodlNFNUMzSkxrVWUtVGpwLUJFNTlSRk4wRmRNcFM4RjdrSEx5RVUwQVZpeE45MEhoME9nSEdnSlZ4OVREM0dPSWZORGdRclZ2TEh4MkY3d0doR3NpNmktSkJrQlZnRm8xUDBiSHVLRUU",
     "CBMihgFBVV95cUxNQU5iYTJsVThfWmJUbVBwYkRXQVpHT1Vvc0YzSkh2MXVydHlRVUJVNzBMZm40SVc4VTJLLUIySE1MaDJUOWRTeDdPTVlPYnRTbERpY1AyU29YTVJ6dkZBTUhyVWkxNjZvczJtY0ZSY05qeXRoWlNqbll4TWJzRk80WkRGMHlXZw",
@@ -299,7 +296,10 @@
     "CBMikAFBVV95cUxPend1WFhxenQ3OG9ZZmJreXVIYTlxY0FFTVQ5TjZlS1VxVktFbTk2dld2SklrUl9VbHA2UUpELUFLenhPVW5oYk1aVUd0aUZ4Q3hraGY2Y1NwRU5nVktMNjJfWVFfV2czc29WVG0xa1R6ZkJ1cGRHRi1ucFFBdzJQR0VYSHU2bEJhdU9NakhPcXU",
     "CBMihwFBVV95cUxNZ3l3b1VyUFB0QVFfU2RHN0xXazkzdHJsTDBPNWI0YS1uWllFNjBJSmZKZlN1cWZuTWF1Z0F0Unp3SVNpRmdBN0o3bk5EMFhDTldQbjI1WjEzNzJTeDdYQnlKNm5FamhuTks5YUVicFJHbTdVMHdvRmlfZzZoWVh6SXkwamRXLU0",
     "CBMikgFBVV95cUxNX21JVkRxdFFpRENhdmFzbDg4Q3NJZzVKSEVGcGFFYm0yVFhEUUl6ZDdfdGZBb3RRblVya0xGSk5iSjhCcVlPQjg2RnZ4MkdpUHVGZ0xsYVZRRlZfbHd4bGd0eE5QQzE4bHhWQ01ZRmw3NkQyenZiVG8wQ2ZlTUlTMzA3QmdEY1FTb0poODllUG9aZw",
-    "CBMifkFVX3lxTE1VV2VMeUhvMWU2TUxReG00aWxVNUtya3B0aS00NmlRMHdyc3J1M0FTb3doandZcUh1SGF1c0pLWUtIM2lwd09odjlNQlJlc3RGQXM3UHdTMUdiWkRVX0JKdlY1eVFLZ1FMVGVvaVJqLWJWTndIZXNLMzJrN3ZBQQ"
+    "CBMifkFVX3lxTE1VV2VMeUhvMWU2TUxReG00aWxVNUtya3B0aS00NmlRMHdyc3J1M0FTb3doandZcUh1SGF1c0pLWUtIM2lwd09odjlNQlJlc3RGQXM3UHdTMUdiWkRVX0JKdlY1eVFLZ1FMVGVvaVJqLWJWTndIZXNLMzJrN3ZBQQ",
+    "CBMijgFBVV95cUxQcVJ2Q2l5Mm1EUF9JR19fSFhPM05xSUVvWElDZXFqMTh1QTI1ZEFRRUUwblNGbC1CY0x6ZkZGaFlUVi1MR3lVN09na0VYZzhCR29DZUcwUW1qMHY0TEFUamtidWpwWUgwU0JBR2x6bE0wZTlYdldFV0tCN0pBZUN3WjlDQXVFSFlvUTRhdU9R",
+    "CBMigwFBVV95cUxOYmx4ZXBXSkFIbGx0WS10U0ZNeHZYc1NnY1ZPNkxWOHJmcElkQWNHRlR1elBQLVBjcEx2SVZqcUx0ZkpGeUNMZ0RKREc4Y0d4ZTZlME1iTFAyYVJuQzFyd01RZkwxUVhJaEJYMDhyNjREXzlSTzVpamdjTlQxeHh2MWItdw",
+    "CBMif0FVX3lxTE1GanlZbzNSRUJQWHI4VlV1UlFXLWc5WXZVNDFIems1ZW5na1ZNQjdsQkVmb29yZzNjQ05tZVQ1LWlFOTd3V3Z6NkQ4UzBIMElZT1lydW1FYkVyYWY0Yl9wRmFDVGJELUF4UEpTLWdBbTBEaEJOYUhHRnZQanIyWW8"
   ],
   "https://www3.nhk.or.jp/rss/news/cat0.xml": [
     "http://www3.nhk.or.jp/news/html/20260724/k10015185791000.html",
@@ -604,9 +604,6 @@
     "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html"
   ],
   "http://feeds.bbci.co.uk/news/world/rss.xml": [
-    "https://www.bbc.co.uk/news/articles/cq98xz602kepo#1",
-    "https://www.bbc.co.uk/news/articles/cme399v0xq9ro#3",
-    "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#0",
     "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o#0",
     "https://www.bbc.co.uk/news/articles/c699eeg377vgo#0",
     "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o#1",
@@ -903,15 +900,12 @@
     "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo#1",
     "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#1",
     "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo#2",
-    "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o#2"
+    "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o#2",
+    "https://www.bbc.co.uk/news/articles/cw2447qzr0vro#0",
+    "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#1",
+    "https://www.bbc.co.uk/news/videos/cm700qxlwqylo#2"
   ],
   "https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en": [
-    "CBMioAFBVV95cUxOa0V1LU16OHdGMGlWUzdJOEtYMmhpTU5qQzJqOUxxYThvYXdmeWRSYldoNE1EQ28teVFsV00xWUxFN2pfU3FGMkVuVVVsbEwtZmxMQm5ERXNQcXN0YksxWmpJeUFEa1lvVGowTVJvT2tQRXBodENoR0h1elhxdkppRUpsdk0wQWVWcUo1bE9vdHc1RkYtVWxTVXZmUTdxU0tz",
-    "CBMiogFBVV95cUxQUzZJZUZOSVlrM3dSelJxNTVsaW8xaHhMblNEMWRFRHZSVF9ISXNwcWZZNS1DMU96UzhxSkw3WkhSNWZXc1pOaGRQbXMycUJKelZWMElHSTZJczJoc2htVURsaGpqWEdqRHRWbUtYR3JWVVh3SFYwdjhxOF9PeDdEdmc4OHhZdUJhX242TE9GTG5OQnpQYzdsWl83Rm1EUXNhdmc",
-    "CBMimgFBVV95cUxQQnd3RkpKSlBqNTBNNlVORFBhODFqZWc2QkdpSlpFbnZMdW55RHlrVkphYnBwUTVsTk1GRHNZSHZtRkVlMTA3RUJMUm1CVnJDMDJSaUx5WlF2OUtIeDhyckZ2Wm9pUm4zN3o4UzRPTVJoYmJNd203SWZPdVktQTZzTTA3VWVmWl92b2lFQm1QbWdsbEFVRllTNV9B",
-    "CBMinwFBVV95cUxNUVl4a05SbGFFUWszcUktelNzTldoX1loVmRIS2JXR3ZOWGM1TzctaG43a2NjbXlIeHRuVFd1YVMtS05nQmZpdGJndHJ5aE1ObzNvSEFIQUZPZUJUU29teVAydW02QkVFdVJfZHphVnhzNnlmTTcwRnIxZkVxcHFtcFJHRkFaOVhsVmhmR01KSG1ZcmlyT1NkT0NCT1lkSEE",
-    "CBMimgFBVV95cUxPQzhWUTJ3ODZXYVc4MURVSUd1OWJXQk9Jb2QyTG9hcjB6ME1TWklhU2Z6cHNHNjd2dFZwTGltQmZxZURUdGRIYWcwUmkzYzVfX3RBbVFfZXBXTG1wVmxkQUlUY3Z5TkFmYjZtUzF2eTBnak9TeTJTakxON09wb19wVnY3cE5iUkhBeVlicjQ0OVExSUNaYTF6Q3h3",
-    "CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR",
     "CBMinAFBVV95cUxPTDRTNGZJeWRQRlUwdFg0T0lfSmZyX3NlVlpBZWFGM1JaT1AxMGF2X0N3eW1veFVrWXZYZHliSmdoWXdzMENhVXU3VkFqbzVKRHVXMlI0ejQzbmpSdWZQSXUyUXBPNUlnNVhURmx2TTB6TDRlckMtNHFlM3BINnpXUjBGZlBQdEd2QlFyamVoNm1RQmhYZnBhWm9WTDQ",
     "CBMilAFBVV95cUxOTk9nWkJVSnE3aVFoSDZycHFqRDBqNlZkUTFBOGtWUzV5WTk5TTNGb1Y4X19oMG9IMVEtVmR3QTZ0VTI2b1B1QTFGNDhUbHA0SlAwd20wd0ZsSS0tdmhaQnhSSXJTd3hPYzMydWZrTXNmOUE1NDJ2Yml1b0dHVWdKSFk0Sl81RnNmMEExZmgxcW9IZ3g3",
     "CBMiiwFBVV95cUxNWF9sUk9tcVM4V0t6R05MN0hnZUF3WGhLTUN3cHk0WlNWdzJaWGVwY3lxNGpwb3IzX0V6My1CcnlaM19TNmFNVTNHSHlvcFZDS2tNRHVfOW1rekJ1LXNOLXpGTzRLdUxsVXdXZWRTV1RxbEQ0VUNtWXVFR1E0QmNpX0ZuYUNIanp2LTBB",
@@ -1205,10 +1199,15 @@
     "CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn",
     "CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE",
     "CBMinwFBVV95cUxOQTBoSHpPWE5MZGdPZG9RLVkyWWtlc1BNZTE3cU04LTVaZzhjLUpFd05SQ2Uwajc3RFQ1Qk1ibUh1M2w2NnB5SHBoXzlmWFN5eHhWY1BUWi1VTi1pT0RYX0tMRFJ6U3dMelB1V2pjbTE1cHdjRFdMb0hxbExsTjJRY09WME9IcmFhQW5rUF8yaU9WNG0zVTNLdTZxbHdVWE0",
-    "CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw"
+    "CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw",
+    "CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw",
+    "CBMikwFBVV95cUxPcVNBdzdWMm5pbmUxUnRsbGFrV3RDM2YxSHgzR013NFRhSmJTOHNWZU9CbEtFeHFyZW9Cem1aTlFwN2VLSnhHTW4xWGNqMmJwMEJvc2VEOWdzUjFCVV9mXzU0WTV4Qnp3VnZRa2RxMFdtNUpENlZEWnJQR2l0bENHbGhOSGJiQTFSdENWWktia2lRakE",
+    "CBMikwFBVV95cUxPcTBYS0ltUzRxb25IWXBtWFVoYU5sZWZqSzIwajVwMFF3eVZZM0pmY3ZyODRUZmpGSTBvTllseW9PMHlkX1dGendRcTNzOEo0SFkwX1Q0YkVqS3NZQllpdXJFMGxYa05sV0w4NnFtdm9uZlZMWXNLNVQzUmJVY0d5NFRwbjl0cTNwNXMwMzRlbXhWUXM",
+    "CBMiiwFBVV95cUxOWEd2YzRJSWVxX3o1S3hsWXRHYzNaaDBfMGl6bjRCNHNXV3NtYkZ6TjNpcXpQZUlsQlVOazZIMjlrRDV5REYtbmtQaEFSbk5SbVEwLWlPMXVZT2JoRXJYenEyR0hickhibENmdU8yX0NNYXZ5Yk9obzYwU2tyMmFmSzc5WFZOZm90Tk1B",
+    "CBMihwFBVV95cUxOQnNqNFgwRFZkYVJNd0c0QnNPQmtQeTdHcUF0Q19GMUd4Y3pUeUlraWo3d3RJVWMyQlZVTW9FVFdBVDRmSThab3B3VWZLNG81THg3MktISm5xS253b2RCcmhFbzZhNTZHdGM4V0FQOUNjRFBlZEVSQWc1V1RyeHZrdGh3dktTUG8",
+    "CBMipwFBVV95cUxQUmRySTdCamd2MEZHOGxDbmFpbXJSdHFiMUZHYXJZS2xJUXNxMnpSbUVDeVlLSkcwZ21PTmJjUmlYbFFQUjE3NEJ3WE5IWTE1ajRRajctOENSZ2ZmcWVkNW5hZXYxSjRnUXVzamppb1ZaMzRlTnBqRkkzaTZVcDh4cFVhU0pkZFBUWHlwcDNzdkMxNmRQTDdwWlVZUjF0OGZ1M3hiaWZycw"
   ],
   "https://www.scmp.com/rss/4/feed": [
-    "https://www.scmp.com/news/china/diplomacy/article/3377495/not-passing-buck-rubio-distances-nvidia-scandal-defends-xi-trump-diplomacy",
     "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
     "https://www.scmp.com/news/us/article/3377492/jacky-liangs-death-revives-stop-asian-hate-pain-6-years-has-anything-changed",
     "https://www.scmp.com/news/china/article/3377483/eu-leaders-aim-meet-chinas-xi-jinping-g20-miami",
@@ -1507,7 +1506,8 @@
     "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us",
     "https://www.scmp.com/news/china/science/article/3379439/just-10-pull-ups-us-navy-seals-fitness-test-goes-viral-chinese-social-media",
     "https://www.scmp.com/news/china/military/article/3379456/china-rolls-out-unified-pla-data-sharing-system-joint-drills-sharpen-combat-edge",
-    "https://www.scmp.com/news/china/science/article/3379339/pulse-device-turns-chinas-artillery-shells-smart-guided-warheads-low-cost"
+    "https://www.scmp.com/news/china/science/article/3379339/pulse-device-turns-chinas-artillery-shells-smart-guided-warheads-low-cost",
+    "https://www.scmp.com/opinion/world-opinion/article/3379001/iran-war-exposes-fragility-americas-encirclement-china"
   ],
   "https://news.google.com/rss/search?q=site:euronews.com&hl=en-US&gl=US&ceid=US:en": [
     "CBMipwFBVV95cUxQWWpaY2JQM3kwNFI2akJkb1NoalppVERvam5GMWNVSWMzbHk4STdhQ202bmRrUGVyeWNQdnJzNm9sRXEzNnNwcE1RTXl0ZFlCTUdpRFVnaXZqOFRoaUlTOHNSYWN6aUVSU1YzY29SVER3MHZMT3hCWHE3VzNaQk9mbFp5VEZEajlBREI2WWNKS2dQZEc4S2hNckZSMC1fVFZVQkpFLVh5aw",
@@ -2114,18 +2114,6 @@
     "https://en.yna.co.kr/view/AEN20261227002500320"
   ],
   "https://www.aljazeera.com/xml/rss/all.xml": [
-    "https://www.aljazeera.com/?t=1798028454",
-    "https://www.aljazeera.com/?t=1798024775",
-    "https://www.aljazeera.com/?t=1798025618",
-    "https://www.aljazeera.com/?t=1798021571",
-    "https://www.aljazeera.com/?t=1798022534",
-    "https://www.aljazeera.com/?t=1798014646",
-    "https://www.aljazeera.com/?t=1798019561",
-    "https://www.aljazeera.com/?t=1798020399",
-    "https://www.aljazeera.com/?t=1798012662",
-    "https://www.aljazeera.com/?t=1798058624",
-    "https://www.aljazeera.com/?t=1798055461",
-    "https://www.aljazeera.com/?t=1798054690",
     "https://www.aljazeera.com/?t=1798055883",
     "https://www.aljazeera.com/?t=1798047103",
     "https://www.aljazeera.com/?t=1798054223",
@@ -2413,7 +2401,19 @@
     "https://www.aljazeera.com/?t=1798370861",
     "https://www.aljazeera.com/?t=1798369209",
     "https://www.aljazeera.com/?t=1798365677",
-    "https://www.aljazeera.com/?t=1798369878"
+    "https://www.aljazeera.com/?t=1798369878",
+    "https://www.aljazeera.com/?t=1798396942",
+    "https://www.aljazeera.com/?t=1798391921",
+    "https://www.aljazeera.com/?t=1798398636",
+    "https://www.aljazeera.com/?t=1798397362",
+    "https://www.aljazeera.com/?t=1798399540",
+    "https://www.aljazeera.com/?t=1798392056",
+    "https://www.aljazeera.com/?t=1798396535",
+    "https://www.aljazeera.com/?t=1798397032",
+    "https://www.aljazeera.com/?t=1798394407",
+    "https://www.aljazeera.com/?t=1798386789",
+    "https://www.aljazeera.com/?t=1798385427",
+    "https://www.aljazeera.com/?t=1798381971"
   ],
   "https://allafrica.com/tools/headlines/rdf/africa/headlines.rdf": [
     "https://allafrica.com/stories/202612010097.html",
